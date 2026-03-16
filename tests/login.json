@@ -1,0 +1,62 @@
+{
+    "common": {
+        "suite_config": {
+            "password": "sTrong@passw0rd!",
+            "normal_user": "hoang09@gmail.com"
+        },
+        "case_config": {
+            "Case_01": {
+                "cart": "Book 01"
+            },
+            "Case_02": {
+                "cart": "Book 02"
+            },
+            "Case_03": {
+                "cart": "Book 03"
+            },
+            "Case_04": {
+                "cart": "Book 04"
+            }
+        }
+    },
+    "by_env": {
+        "dev": {
+            "suite_config": {
+                "base_url": "https://e-commerce-dev.betterbytesvn.com/"
+            },
+            "case_config": {
+                "Case_01": {
+                    "cart": "Book 10"
+                },
+                "Case_02": {
+                    "cart": "Book 20"
+                },
+                "Case_03": {
+                    "cart": "Book 30"
+                },
+                "Case_04": {
+                    "cart": "Book 40"
+                }
+            }
+        },
+        "production": {
+            "suite_config": {
+                "base_url": "https://e-commerce.betterbytesvn.com/"
+            },
+            "case_config": {
+                "Case_01": {
+                    "cart": "Book 100"
+                },
+                "Case_02": {
+                    "cart": "Book 200"
+                },
+                "Case_03": {
+                    "cart": "Book 300"
+                },
+                "Case_04": {
+                    "cart": "Book 400"
+                }
+            }
+        }
+    }
+}
